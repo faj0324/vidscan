@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vidscan"
+version = "0.1.0"
+description = "CLI tool that scans a video with YOLOv11, writing an annotated video, a JSON detection report, and a summary chart"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "ultralytics>=8.4.92",
+    "opencv-python-headless>=5.0.0",
+    "matplotlib>=3.11.0",
+]
+
+[project.scripts]
+vidscan = "vidscan.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

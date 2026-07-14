@@ -1,0 +1,6 @@
+# Pi 5 / Python 3.12 (aarch64). opencv-python-headless (not opencv-python)
+# since vidscan is a CLI tool with no GUI display needs -- avoids pulling in
+# GTK/Qt.
+ultralytics>=8.4.92
+opencv-python-headless>=5.0.0
+matplotlib>=3.11.0
